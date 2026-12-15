@@ -43,7 +43,7 @@ export default async function HomePage({
           className={styles.heroImage}
           src="/brand/home-hero.jpg"
           width={1344}
-          height={752}
+          height={796}
           alt="A hand holds a phone in front of a black obsidian sculpture. On the phone screen, three notes labeled Form, Material and Concept float beside the piece."
         />
         <div className={styles.heroIn}>
