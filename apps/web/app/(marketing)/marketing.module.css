@@ -345,7 +345,7 @@
   width: 100vw;
   transform: translateX(-50%);
   z-index: -1;
-  background: radial-gradient(70% 90% at 50% 50%, #223070 0%, transparent 100%);
+  background: radial-gradient(90% 110% at 50% 50%, #1a2248 0%, #0a0a0c 60%, #000 100%);
 }
 
 :global(html[data-theme='light']) .stepsBand::before {
