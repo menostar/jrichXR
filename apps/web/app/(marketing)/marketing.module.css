@@ -336,8 +336,6 @@
     aspect-ratio: 1 / 1;
     object-fit: cover;
     object-position: 70% center;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20%);
-    mask-image: linear-gradient(to bottom, transparent 0, #000 20%);
   }
 
   .hero::after {
