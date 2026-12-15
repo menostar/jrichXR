@@ -49,7 +49,7 @@ export default async function HomePage({
         <div className={styles.heroIn}>
           <div className={styles.heroCopy}>
             <h1 id="home-title" className={styles.heroTitle}>
-              <span className={styles.heroLine}>Let visitors experience your art.</span>
+              <span className={styles.heroLine}>Let visitors fully experience your art.</span>
             </h1>
             <p className={styles.heroLead}>
               Scan it with a phone. Your notes, audio and links appear on the work.
