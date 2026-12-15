@@ -322,19 +322,22 @@
 
 @media (max-width: 720px) {
   .hero {
-    --h-fg: var(--m-fg);
-    --h-link: var(--m-link);
+    --h-fg: #101014;
+    --h-link: #022a52;
     flex-direction: column-reverse;
     align-items: stretch;
     min-height: 0;
-    background: transparent;
+    background: #9fa3a4;
   }
 
   .heroImage {
     position: static;
     height: auto;
-    aspect-ratio: 1344 / 752;
-    object-position: center;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: 70% center;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20%);
+    mask-image: linear-gradient(to bottom, transparent 0, #000 20%);
   }
 
   .hero::after {
@@ -342,7 +345,7 @@
   }
 
   .heroIn {
-    padding: 2rem 1.25rem 1.5rem;
+    padding: 2rem 1.25rem 0.5rem;
   }
 }
 
