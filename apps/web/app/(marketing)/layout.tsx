@@ -33,9 +33,7 @@ export default function MarketingLayout({
       </header>
       <div className={styles.main}>{children}</div>
       <footer className={styles.footer}>
-        <Link href="/shop">Shop</Link>
-        <Link href="/try">Open the experience</Link>
-        <Link href="/marker">Print marker</Link>
+        <span>&copy; 2026 TagXR</span>
       </footer>
     </div>
   );

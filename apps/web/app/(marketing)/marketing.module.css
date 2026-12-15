@@ -109,6 +109,7 @@
 .footer {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem 1.5rem;
   padding: 1.25rem max(1.25rem, calc((100% - 72rem) / 2 + 1.25rem));
   border-top: 1px solid var(--m-line-soft);
