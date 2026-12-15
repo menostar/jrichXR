@@ -231,12 +231,12 @@
   align-items: stretch;
   width: 100vw;
   margin: -2.5rem 0 0 calc(50% - 50vw);
-  background: radial-gradient(90% 110% at 50% 45%, #1a2248 0%, #0a0a0c 60%, #000 100%);
+  background: radial-gradient(60% 100% at 50% 40%, #243272 0%, #1a2248 30%, #0a0a0c 75%, #000 100%);
   color: var(--h-fg);
 }
 
 :global(html[data-theme='light']) .hero {
-  background: radial-gradient(90% 110% at 50% 45%, #dfe6f4 0%, #eff1f9 60%, #f6f7fc 100%);
+  background: radial-gradient(60% 100% at 50% 40%, #cbd8f2 0%, #dfe6f4 30%, #eff1f9 75%, #f6f7fc 100%);
 }
 
 .heroImage {
@@ -356,7 +356,7 @@
   width: 100vw;
   transform: translateX(-50%);
   z-index: -1;
-  background: radial-gradient(90% 110% at 50% 50%, #1a2248 0%, #0a0a0c 60%, #000 100%);
+  background: radial-gradient(60% 100% at 50% 50%, #243272 0%, #1a2248 30%, #0a0a0c 75%, #000 100%);
 }
 
 :global(html[data-theme='light']) .stepsBand::before {
