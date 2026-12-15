@@ -268,10 +268,20 @@
 
 .heroTitle {
   margin: 0 0 1rem;
-  font-size: clamp(1.2rem, 5.2vw, 3.25rem);
+  font-size: clamp(1.9rem, 4.6vw, 3.25rem);
   font-weight: 600;
   line-height: 1.1;
+}
+
+.heroLine {
+  display: block;
   white-space: nowrap;
+}
+
+.heroNote {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 0.95rem;
+  opacity: 0.85;
 }
 
 .heroLead {
@@ -315,11 +325,15 @@
 @media (max-width: 720px) {
   .heroTitle {
     font-size: clamp(1.9rem, 8.5vw, 2.6rem);
-    white-space: normal;
   }
 
   .heroImage {
     aspect-ratio: 1 / 1;
+  }
+
+  .heroLine {
+    white-space: normal;
+    text-wrap: balance;
   }
 
   .heroCopy {

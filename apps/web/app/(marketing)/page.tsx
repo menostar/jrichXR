@@ -49,16 +49,17 @@ export default async function HomePage({
         <div className={styles.heroIn}>
           <div className={styles.heroCopy}>
             <h1 id="home-title" className={styles.heroTitle}>
-              Let your artwork tell its story
+              <span className={styles.heroLine}>Don&apos;t just display your art.</span>{' '}
+              <span className={styles.heroLine}>Let visitors experience it.</span>
             </h1>
             <p className={styles.heroLead}>
-              Tag a piece in the Studio. Visitors scan it with their phone and
-              see your notes, audio and links appear on the work itself. No app
-              to install. Safari or Chrome is enough.
+              Tag a piece with TagXR. Visitors scan it with their phone, and
+              your notes, audio and links appear on the work itself.
             </p>
             <Link href={testHref} className={styles.heroCta}>
               Join the test
             </Link>
+            <p className={styles.heroNote}>No app required.</p>
             <Link href="/try" className={styles.heroQuiet}>
               Already joined? Open the experience
             </Link>
