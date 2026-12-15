@@ -223,16 +223,20 @@
 }
 
 .hero {
-  --h-fg: #101014;
-  --h-link: #022a52;
+  --h-fg: var(--m-fg);
+  --h-link: var(--m-link);
   position: relative;
   display: flex;
   flex-direction: column-reverse;
   align-items: stretch;
   width: 100vw;
   margin: -2.5rem 0 0 calc(50% - 50vw);
-  background: #a1a6a5;
+  background: radial-gradient(90% 110% at 50% 45%, #1a2248 0%, #0a0a0c 60%, #000 100%);
   color: var(--h-fg);
+}
+
+:global(html[data-theme='light']) .hero {
+  background: radial-gradient(90% 110% at 50% 45%, #dfe6f4 0%, #eff1f9 60%, #f6f7fc 100%);
 }
 
 .heroImage {
