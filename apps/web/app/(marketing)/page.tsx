@@ -37,25 +37,7 @@ export default async function HomePage({
 
   return (
     <main>
-      <section className={styles.heroCopy} aria-labelledby="home-title">
-        <h1 id="home-title" className={styles.heroTitle}>
-          Let your artwork tell its story
-        </h1>
-        <p className={styles.heroLead}>
-          Tag a piece in the Studio. Visitors scan it with their phone and see
-          your notes, audio and links appear on the work itself. No app to
-          install. Safari or Chrome is enough.
-        </p>
-        <div className={styles.heroActions}>
-          <Link href={testHref} className={styles.primary}>
-            Join the test
-          </Link>
-          <Link href="/try" className={styles.quiet}>
-            Already joined? Open the experience
-          </Link>
-        </div>
-      </section>
-      <div className={styles.imageWrap}>
+      <section className={styles.hero} aria-labelledby="home-title">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className={styles.heroImage}
@@ -64,7 +46,25 @@ export default async function HomePage({
           height={752}
           alt="A hand holds a phone in front of a black obsidian sculpture. On the phone screen, three notes labeled Form, Material and Concept float beside the piece."
         />
-      </div>
+        <div className={styles.heroIn}>
+          <div className={styles.heroCopy}>
+            <h1 id="home-title" className={styles.heroTitle}>
+              Let your artwork tell its story
+            </h1>
+            <p className={styles.heroLead}>
+              Tag a piece in the Studio. Visitors scan it with their phone and
+              see your notes, audio and links appear on the work itself. No app
+              to install. Safari or Chrome is enough.
+            </p>
+            <Link href={testHref} className={styles.heroCta}>
+              Join the test
+            </Link>
+            <Link href="/try" className={styles.heroQuiet}>
+              Already joined? Open the experience
+            </Link>
+          </div>
+        </div>
+      </section>
       <section className={styles.stepsBand} aria-labelledby="steps-title">
         <h2 id="steps-title" className={styles.stepsHeading}>
           How to tag a piece
