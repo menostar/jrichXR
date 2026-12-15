@@ -59,7 +59,7 @@ export default async function HomePage({
             <Link href={testHref} className={styles.heroCta}>
               Join the test
             </Link>
-            <p className={styles.heroNote}>No app required.</p>
+            <p className={styles.heroNote}>No app install required.</p>
             <Link href="/try" className={styles.heroQuiet}>
               Already joined? Open the experience
             </Link>
