@@ -313,6 +313,11 @@
 }
 
 @media (max-width: 720px) {
+  .heroTitle {
+    font-size: clamp(1.9rem, 8.5vw, 2.6rem);
+    white-space: normal;
+  }
+
   .heroImage {
     aspect-ratio: 1 / 1;
   }
