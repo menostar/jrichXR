@@ -1,13 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { config } from '@/lib/config';
 import styles from './marketing.module.css';
 
 export const metadata: Metadata = {
   title: { absolute: 'TagXR' },
   description:
-    'Web AR for Untitled No. 7, scan a marker, see the finished obsidian piece, tap to morph to the raw stone. No app install.',
+    'Tag your artwork. Visitors scan it with their phone and see your notes float on the piece. No app to install.',
 };
 
 function utmQuery(
@@ -35,39 +34,65 @@ export default async function HomePage({
   }
 
   const testHref = `/test${utmQuery(query)}`;
-  const piece = config.piece;
 
   return (
     <main>
-      <p className={styles.kicker}>{piece.title}</p>
-      <h1 className={styles.title}>{piece.gateTitle}</h1>
-      <p className={styles.lead}>
-        Scan a marker beside the sculpture. The finished black-obsidian piece
-        appears on your phone. Tap to morph to the raw, guide-marked stone while
-        the artist narrates. No app install. Safari or Chrome is enough.
-      </p>
-      <ol className={styles.steps}>
-        <li>
-          <span className={styles.stepNum}>1</span>
-          <span>Join the tester list with your email.</span>
-        </li>
-        <li>
-          <span className={styles.stepNum}>2</span>
-          <span>Print the image marker on matte paper.</span>
-        </li>
-        <li>
-          <span className={styles.stepNum}>3</span>
-          <span>Open the experience on your phone and aim at the marker.</span>
-        </li>
-      </ol>
-      <div className={styles.actions}>
-        <Link href={testHref} className={styles.primary}>
-          Join the test
-        </Link>
-        <Link href="/try" className={styles.quiet}>
-          Already joined? Open the experience
-        </Link>
+      <section className={styles.heroCopy} aria-labelledby="home-title">
+        <h1 id="home-title" className={styles.heroTitle}>
+          Let your artwork tell its story
+        </h1>
+        <p className={styles.heroLead}>
+          Tag a piece in the Studio. Visitors scan it with their phone and see
+          your notes, audio and links appear on the work itself. No app to
+          install. Safari or Chrome is enough.
+        </p>
+        <div className={styles.heroActions}>
+          <Link href={testHref} className={styles.primary}>
+            Join the test
+          </Link>
+          <Link href="/try" className={styles.quiet}>
+            Already joined? Open the experience
+          </Link>
+        </div>
+      </section>
+      <div className={styles.imageWrap}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          className={styles.heroImage}
+          src="/brand/home-hero.jpg"
+          width={1344}
+          height={752}
+          alt="A hand holds a phone in front of a black obsidian sculpture. On the phone screen, three notes labeled Form, Material and Concept float beside the piece."
+        />
       </div>
+      <section className={styles.stepsBand} aria-labelledby="steps-title">
+        <h2 id="steps-title" className={styles.stepsHeading}>
+          How to tag a piece
+        </h2>
+        <ol className={styles.steps}>
+          <li>
+            <span className={styles.stepNum}>1</span>
+            <span>
+              <strong>Tag your piece.</strong> Add notes, audio and links to
+              the work in the Studio.
+            </span>
+          </li>
+          <li>
+            <span className={styles.stepNum}>2</span>
+            <span>
+              <strong>Place the marker.</strong> Print it and set it beside
+              the sculpture.
+            </span>
+          </li>
+          <li>
+            <span className={styles.stepNum}>3</span>
+            <span>
+              <strong>Visitors scan.</strong> Pins appear on the piece, right
+              in their browser.
+            </span>
+          </li>
+        </ol>
+      </section>
     </main>
   );
 }
