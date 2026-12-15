@@ -60,9 +60,6 @@ export default async function HomePage({
               Join the test
             </Link>
             <p className={styles.heroNote}>No app install required.</p>
-            <Link href="/try" className={styles.heroQuiet}>
-              Already joined? Open the experience
-            </Link>
           </div>
         </div>
       </section>
