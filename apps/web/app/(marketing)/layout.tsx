@@ -14,7 +14,7 @@ export default function MarketingLayout({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             className={`${styles.wordmarkLogo} ${styles.logoDark}`}
-            src="/brand/tagxr-logo-white-notm.svg"
+            src="/brand/tagxr-logo-teal.svg"
             alt="TagXR"
           />
           {/* eslint-disable-next-line @next/next/no-img-element */}
