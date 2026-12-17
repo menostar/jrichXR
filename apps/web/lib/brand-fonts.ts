@@ -3,6 +3,7 @@ import {
   Cormorant_Garamond,
   DM_Serif_Display,
   Inter,
+  Manrope,
   Playfair_Display,
   Space_Grotesk,
 } from 'next/font/google';
@@ -10,6 +11,7 @@ import {
 // preload: false keeps unused faces off the network; only the font a page
 // actually renders gets downloaded.
 const inter = Inter({ subsets: ['latin'], preload: false, variable: '--font-inter' });
+const manrope = Manrope({ subsets: ['latin'], preload: false, variable: '--font-manrope' });
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
   preload: false,
@@ -37,6 +39,7 @@ const cormorant = Cormorant_Garamond({
 /** Class names that define every `--font-*` variable; put on <html>. */
 export const brandFontVariables = [
   inter.variable,
+  manrope.variable,
   spaceGrotesk.variable,
   archivo.variable,
   dmSerif.variable,

@@ -41,12 +41,12 @@ textarea {
   font-weight: 600;
 }
 
-/* Type pairing: Space Grotesk for titles, Inter (free SF Pro stand-in) for everything else. */
+/* Type pairing: Manrope for titles, Inter for everything else. Space Grotesk stays loaded for the artist font choice. */
 h1,
 h2,
 h3 {
   font-family:
-    var(--font-space-grotesk),
+    var(--font-manrope),
     'Avenir Next',
     'Segoe UI',
     Helvetica,
